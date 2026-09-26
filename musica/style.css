@@ -282,3 +282,33 @@ hr {
 	display: inline-block;
 	vertical-align: top;
 }
+
+.period_content {
+	min-height: 200px;
+	max-width: 1100px;
+	margin: 20px auto;
+	padding: 20px;
+	background-color: #FFFFFF;
+	border: 1px solid #DDDDDD;
+	text-align:center;
+}
+
+.period_image {
+	width: 180px;
+	height: 180px;
+	border: 1px solid #EEEEEE;
+	margin-left: 320px;
+}
+
+.period_text {
+	display: inline-block;
+	min-height: 200px;
+	width: 500px;
+	vertical-align: top;
+	text-align: justify;
+	padding: 5px;
+	font-size: 15px;
+	font-family: Arial,Helvetica,sans-serif;
+	color: #555555;
+	text-shadow: 0px 1px 0px #EEEEEE;
+}
